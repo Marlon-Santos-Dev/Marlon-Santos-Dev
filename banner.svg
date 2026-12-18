@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-label="Marlon Santos, estudante de ADS aprendendo JavaScript e buscando estágio">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1020"/><stop offset="1" stop-color="#1a1330"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ade80" stop-opacity="0"/><stop offset=".85" stop-color="#4ade80" stop-opacity=".35"/><stop offset="1" stop-color="#4ade80" stop-opacity=".9"/></linearGradient>
+<clipPath id="painel"><rect x="20" y="50" width="330" height="390" rx="8"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+.ln{font-size:13px;fill:#cbd5e1;opacity:0;animation:in .35s ease-out forwards}
+.a{font-size:6.5px;letter-spacing:0px;opacity:0;animation:in .2s linear forwards}
+.a .f{fill:#4a5b94} .a .r{fill:#dbe4ff} .g{fill:#4ade80} .k{fill:#a5b4fc} .dim{fill:#475069} .v{fill:#e2e8f0} .v2{fill:#cbd5e1} .h{fill:#c4b5fd}
+.scan{animation:desce 5s linear infinite}
+.cur{animation:pisca 1s steps(1) infinite}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes desce{from{transform:translateY(-60px)}to{transform:translateY(440px)}}
+@keyframes pisca{50%{opacity:0}}
+</style>
+<rect x="1" y="1" width="898" height="458" rx="14" fill="url(#bg)" stroke="#2e2a52"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<rect x="84" y="11" width="118" height="22" rx="5" fill="#1e1b3a" stroke="#2e2a52"/>
+<text x="100" y="26" style="font-size:12px;fill:#a5b4fc">▣ README.md</text>
+<text x="880" y="26" text-anchor="end" style="font-size:12px;fill:#475069">~/marlon-santos-dev</text>
+<rect x="20" y="50" width="330" height="390" rx="8" fill="#0a0d1a" stroke="#2e2a52"/>
+<g clip-path="url(#painel)">
+<text class="a" style="animation-delay:0.000s" x="28" y="62.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-:=-:-=:-:=-:-=:-:=-:-=:-:=-</tspan><tspan class="r">@@@@</tspan><tspan class="f">-:=-:-=:-:=-:-=:-:=-:-=:-:=-:-=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.025s" x="28" y="69.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-:-=:-:=-:-=:-:=-:</tspan><tspan class="r">@@@%@*-::...:=+#@@@@@</tspan><tspan class="f">=-:-=:-:=-:-=:-:=-:-=:-:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.050s" x="28" y="76.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-=:-:=-:-=:-:=</tspan><tspan class="r">@#-:......              ..:+@@</tspan><tspan class="f">:=-:-=:-:=-:-=:-:=-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.075s" x="28" y="83.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=:-:=-:-=:-:</tspan><tspan class="r">@%:.     ::    .    ..  ..     ..:-@@</tspan><tspan class="f">:-:=-:-=:-:=-:-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.100s" x="28" y="90.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-:=-:-=:-</tspan><tspan class="r">@@-:..               .:::.::         ...:@@</tspan><tspan class="f">:-=:-:=-:-=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.125s" x="28" y="97.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-:-=:</tspan><tspan class="r">@@::..                                  :=-...-@</tspan><tspan class="f">-:=-:-=:-:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.150s" x="28" y="104.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-=</tspan><tspan class="r">@@+:..                                       --.   .=@</tspan><tspan class="f">-=:-:=-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.175s" x="28" y="111.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=</tspan><tspan class="r">@+:.... ..:::..                 .   .           ..      :#@</tspan><tspan class="f">=-:-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.200s" x="28" y="118.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:</tspan><tspan class="r">#-...::-:-::::          .::      .----::..       ..:.      .+@</tspan><tspan class="f">=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.225s" x="28" y="125.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-</tspan><tspan class="r">@#: :.:.::..           :-=-:.         ..   ... .:.::::        :%</tspan><tspan class="f">:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.250s" x="28" y="132.0" xml:space="preserve"><tspan class="f">:=-:-=:-:</tspan><tspan class="r">@+. ...  .:.:. ....   :::...:::      ...   . .::-=:.     .   .  .*</tspan><tspan class="f">:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.275s" x="28" y="139.0" xml:space="preserve"><tspan class="f">-:-=:-:=-</tspan><tspan class="r">:  .:. .-:::..:::. .-:--===:.  =:   .:...   . -=-..:.            :@</tspan><tspan class="f">:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.300s" x="28" y="146.0" xml:space="preserve"><tspan class="f">-=:-:=-:</tspan><tspan class="r"># . .:.:-:::::. .:.:--++#%#%#==:.:=:  .::..::-.  .                -</tspan><tspan class="f">-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.325s" x="28" y="153.0" xml:space="preserve"><tspan class="f">:-:=-:-=</tspan><tspan class="r">:.. ....   :::.:---++*%####%@@%%*-:==:..:::: ::.                  .@</tspan><tspan class="f">-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.350s" x="28" y="160.0" xml:space="preserve"><tspan class="f">:=-:-=:-</tspan><tspan class="r">=.. ...  ..:::::-==*#%#%%%@%@@@@@@%-:++:.  :.                     .:@</tspan><tspan class="f">=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.375s" x="28" y="167.0" xml:space="preserve"><tspan class="f">-:-=:-:=</tspan><tspan class="r">+.  ..   . ..:==+***#%#@%%@%@@@@@@@@+:-*+:         .   ::          .:</tspan><tspan class="f">-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.400s" x="28" y="174.0" xml:space="preserve"><tspan class="f">-=:-:=-:</tspan><tspan class="r">#.. ..  ..   --=*+*##%%%%@@%@@@@@@@@@%=+%@*-.          -=         ..:</tspan><tspan class="f">=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.425s" x="28" y="181.0" xml:space="preserve"><tspan class="f">:-:=-:-=</tspan><tspan class="r">@:    .:     ==*****####%%#%%%@@@@@@@%@##%@@%*++++=..=:=+-   :: .  .@</tspan><tspan class="f">:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.450s" x="28" y="188.0" xml:space="preserve"><tspan class="f">:=-:-=:-:</tspan><tspan class="r">@.   ..    .+=*++++*#*%%%%%@@@@@%%%@%@@@@%%%@@@@%%##**+++=-  .:   :</tspan><tspan class="f">-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.475s" x="28" y="195.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:</tspan><tspan class="r">:     .-::-==*##%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%##*+====:   :.:@</tspan><tspan class="f">:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.500s" x="28" y="202.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=</tspan><tspan class="r">@...  :++=++++=--==+*+#%@@@@@@@@@@@@@@@@@@@@%%##+=---=++===.  .:@</tspan><tspan class="f">-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.525s" x="28" y="209.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-</tspan><tspan class="r">@::.  -+===:...:::::......:-+%@@@@@@@++=::....::::::....-==-.:.+</tspan><tspan class="f">:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.550s" x="28" y="216.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-</tspan><tspan class="r">@.:. =+==..-++*#%%%%#*+:..::-@@@@@@#-:..::=+#%%%##*+=-..-=-.:.@</tspan><tspan class="f">-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.575s" x="28" y="223.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=</tspan><tspan class="r">=.-.===::*#***++***#####*===#@@@@%+--+###**++++==****+--+=..:</tspan><tspan class="f">:-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.600s" x="28" y="230.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-</tspan><tspan class="r">@:..-+++**+=:::.    -#**%%-:-*%@#+-:=@@*+#+    .:::=++*+=+..:</tspan><tspan class="f">=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.625s" x="28" y="237.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-</tspan><tspan class="r">@:.=++++++:.=@#. .:@@%*%@+-:=+##+:-=%#+*@@-..:#%=.:=++==+..#</tspan><tspan class="f">-:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.650s" x="28" y="244.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=</tspan><tspan class="r">@%%@:.=+++#*-:-::=*+*%#=*%#=-=-+#%%#---=+*==*%#++-::-:-+**+*::@%*#</tspan><tspan class="f">-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.675s" x="28" y="251.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:</tspan><tspan class="r">*==#+:=++*#*+*++=++*#*#**+=-=--*###+-===+++**###++*+**+*#*+*-=#+*+@</tspan><tspan class="f">-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.700s" x="28" y="258.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=</tspan><tspan class="r">@@%#%-+++******####%@@%#***+=-=*#%#+:-++*%%%%%@@@##*++*++*++-*%+@@</tspan><tspan class="f">:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.725s" x="28" y="265.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:</tspan><tspan class="r">@%##==+++**#*+***%%%%##%%*+--+*#%%#*--+*#@%##%%###***#***++=+#*@@</tspan><tspan class="f">-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.750s" x="28" y="272.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:</tspan><tspan class="r">*%%-=++*##%%#%%%%%#%%%@%*--++#%@@@@%=-#%@@@%%%%%@%%%%%#*+++*@%#@</tspan><tspan class="f">-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.775s" x="28" y="279.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=</tspan><tspan class="r">%@@*==+*#%%%%@%@@@@@@@@@==*%@@@@@@@#+:+@@@@@@@@@@@@%%%#*+=+@@@#</tspan><tspan class="f">=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.800s" x="28" y="286.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-</tspan><tspan class="r">#@@%==+*##%%%%%@@@@@@@@@=*+::*@@@#::+++@@@@@@@@@%@@%%##*+==@@@%</tspan><tspan class="f">-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.825s" x="28" y="293.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=</tspan><tspan class="r">@**--==+*%%#%%%%%@@@@@@@@+%+:==+==:+#+%@@@@@@@%@@%%%%#*++=:+#*@</tspan><tspan class="f">=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.850s" x="28" y="300.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-</tspan><tspan class="r">%=#===+##%%%%%%##%@@@@%%*+=+%%###+--+##%%@@%@%#%##%#**+==*@#*</tspan><tspan class="f">-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.875s" x="28" y="307.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=:-</tspan><tspan class="r">**===+#########%%@@@%##*+-:#@@@@===-=+##%@@%######***+=-+@#@</tspan><tspan class="f">-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:0.900s" x="28" y="314.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-:=-</tspan><tspan class="r">@--=+*######%#%@@#*=+=-=-=+=*@%+==--:-=+*+##*###***+=---#@</tspan><tspan class="f">=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:0.925s" x="28" y="321.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-:-=</tspan><tspan class="r">@%-+**########+-+==++*%#@@@%#%@@%%%#*+-=-+#*#*****+=-@@</tspan><tspan class="f">=:-:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:0.950s" x="28" y="328.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-=:-:=</tspan><tspan class="r">-=****#####%+-+###*#####@%@%%*+***#####++*##*++++-+</tspan><tspan class="f">=:-:=-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:0.975s" x="28" y="335.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=:-:=-:</tspan><tspan class="r">#-+****##%###%*=:::::::::-::::::::::=*#%*##*++++=-@</tspan><tspan class="f">-:=-:-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:1.000s" x="28" y="342.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-:=-:-=:</tspan><tspan class="r">=-+**++*%%%%%@#=-===++*+*++***+===-*###%%#*==++:#</tspan><tspan class="f">:=-:-=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:1.025s" x="28" y="349.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-:-=:-:</tspan><tspan class="r">@=-++**+*@@%%%%##*+*%%@@@@@@%##*****##%%#*+==+:+</tspan><tspan class="f">=-:-=:-:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:1.050s" x="28" y="356.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-=:-:=-:-</tspan><tspan class="r">*-++++**#%###%%#%#*+=-=--===*##%###****+=+=-+</tspan><tspan class="f">-:-=:-:=-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:1.075s" x="28" y="363.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=:-:=-:-=:-</tspan><tspan class="r">#-+****##****#######+=--+***###*****+*+++=:%</tspan><tspan class="f">-=:-:=-:-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:1.100s" x="28" y="370.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-:=-:-=:-:=</tspan><tspan class="r">@:-=+**#**#*++*##%%%%@%%%%#%##**+*#***+=--=#</tspan><tspan class="f">:-:=-:-=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:1.125s" x="28" y="377.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-:-=:-:=-:</tspan><tspan class="r">@==::-=*++*#**%#*******#*+#%%##**++==--::++*</tspan><tspan class="f">:=-:-=:-:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:1.150s" x="28" y="384.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-=:-:=-:-=</tspan><tspan class="r">@=#*=:::==---=***#+=#*++#****:------:.:=##++</tspan><tspan class="f">-:-=:-:=-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:1.175s" x="28" y="391.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=:-:=-:-=:-</tspan><tspan class="r">@=*##+:..::-=-:==*+=%*=**#++===-:::..:+%#**=@</tspan><tspan class="f">=:-:=-:-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:1.200s" x="28" y="398.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-:=-:-=:-:=</tspan><tspan class="r">@=#####+....:-=++=++=+=--+=-=+=-:. .=##%%#*=@</tspan><tspan class="f">-:=-:-=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:1.225s" x="28" y="405.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-:-=:-:=-:</tspan><tspan class="r">@=*#%%##*-.   .:.--:-=:-:---::.   .=#%%@%%#=%</tspan><tspan class="f">=-:-=:-:=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:1.250s" x="28" y="412.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-=:-:=-:-=</tspan><tspan class="r">@=*#%%#**+=-.   .:::--==-:...   :-+*#%@@@%#+*</tspan><tspan class="f">:-=:-:=-:-=:-:=-:-=:</tspan></text>
+<text class="a" style="animation-delay:1.275s" x="28" y="419.0" xml:space="preserve"><tspan class="f">-:-=:-:=-:-=:-:=-:-=:</tspan><tspan class="r">@==*##%%*++===-:..............:--==+*#@@@@%%*-#@@</tspan><tspan class="f">:=-:-=:-:=-:-=:-:</tspan></text>
+<text class="a" style="animation-delay:1.300s" x="28" y="426.0" xml:space="preserve"><tspan class="f">-=:-:=-:-=:-:=-:-=:</tspan><tspan class="r">@@::+*##%%#*=-==+++=---::::==-=++=++==*%@@@@%%#+:-+%@</tspan><tspan class="f">-=:-:=-:-=:-:=-</tspan></text>
+<text class="a" style="animation-delay:1.325s" x="28" y="433.0" xml:space="preserve"><tspan class="f">:-:=-:-=:-:=-:-</tspan><tspan class="r">@@%@%::=**##%@%#*=-==+##%@@@@@@@@@%##*++==#%%@@@@%#+--::#@%@</tspan><tspan class="f">=-:-=:-:=-:-</tspan></text>
+<text class="a" style="animation-delay:1.350s" x="28" y="440.0" xml:space="preserve"><tspan class="f">:=-:-=:-:=-:-</tspan><tspan class="r">@+*@@@=--=+*##%%%#*+===++*%%@@@@@@@%%#***++*#%@@@@%%#*=====#@@@@%+%@</tspan><tspan class="f">=-:-=:</tspan></text>
+<rect class="scan" x="20" y="0" width="330" height="60" fill="url(#scan)" opacity=".5"/>
+</g>
+<text class="ln" style="animation-delay:0.60s" x="372" y="78"><tspan class="g">marlon@github</tspan></text>
+<text class="ln" style="animation-delay:0.72s" x="372" y="96"><tspan class="dim">─────────────</tspan></text>
+<text class="ln" style="animation-delay:0.84s" x="372" y="118"><tspan class="k">· Nome: </tspan><tspan class="dim">................................ </tspan><tspan class="v">Marlon Santos</tspan></text>
+<text class="ln" style="animation-delay:0.96s" x="372" y="137"><tspan class="k">· Curso: </tspan><tspan class="dim">........................... </tspan><tspan class="v">ADS · 2º semestre</tspan></text>
+<text class="ln" style="animation-delay:1.08s" x="372" y="156"><tspan class="k">· Foco: </tspan><tspan class="dim">.................................... </tspan><tspan class="v">Front-end</tspan></text>
+<text class="ln" style="animation-delay:1.20s" x="372" y="175"><tspan class="k">· Local: </tspan><tspan class="dim">............................ </tspan><tspan class="v">Campo Grande, MS</tspan></text>
+<text class="ln" style="animation-delay:1.32s" x="372" y="194"><tspan class="k">· Status: </tspan><tspan class="dim">........................... </tspan><tspan class="v">Buscando estágio</tspan></text>
+<text class="ln" style="animation-delay:1.44s" x="372" y="213"><tspan class="k">· Linguagens: </tspan><tspan class="dim">.................. </tspan><tspan class="v">JavaScript, HTML, CSS</tspan></text>
+<text class="ln" style="animation-delay:1.56s" x="372" y="237"><tspan class="dim">─ </tspan><tspan class="h">Sobre</tspan><tspan class="dim"> ──────────────────────────────────────────────</tspan></text>
+<text class="ln" style="animation-delay:1.68s" x="372" y="256"><tspan class="v2">“Tudo o que temos de decidir é o que fazer</tspan></text>
+<text class="ln" style="animation-delay:1.80s" x="372" y="275"><tspan class="v2">com o tempo que nos é dado.”  — Gandalf</tspan></text>
+<text class="ln" style="animation-delay:1.92s" x="372" y="299"><tspan class="dim">─ </tspan><tspan class="h">Contato</tspan><tspan class="dim"> ────────────────────────────────────────────</tspan></text>
+<text class="ln" style="animation-delay:2.04s" x="372" y="318"><tspan class="k">· GitHub: </tspan><tspan class="dim">............... </tspan><tspan class="v">github.com/Marlon-Santos-Dev</tspan></text>
+<text class="ln" style="animation-delay:2.16s" x="372" y="337"><tspan class="k">· LinkedIn: </tspan><tspan class="dim">............... </tspan><tspan class="v">in/marlon-santos-38b768435</tspan></text>
+<text class="ln" style="animation-delay:2.28s" x="372" y="361"><tspan class="dim">─ </tspan><tspan class="h">Agora</tspan><tspan class="dim"> ──────────────────────────────────────────────</tspan></text>
+<text class="ln" style="animation-delay:2.40s" x="372" y="380"><tspan class="k">· Estudando: </tspan><tspan class="dim">............................... </tspan><tspan class="g">DOM e Git</tspan></text>
+<text class="ln" style="animation-delay:2.52s" x="372" y="399"><tspan class="k">· Construindo: </tspan><tspan class="dim">..................... </tspan><tspan class="g">Controle de vagas</tspan></text>
+<text class="ln" style="animation-delay:2.64s" x="372" y="428"><tspan class="g">marlon@github</tspan><tspan class="dim">:~$ </tspan><tspan class="g cur">█</tspan></text>
+</svg>
