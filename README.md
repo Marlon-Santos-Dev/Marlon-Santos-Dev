@@ -13,9 +13,9 @@ Estudante de **Análise e Desenvolvimento de Sistemas** (2º semestre) em Campo 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 🚧 Em construção
+### 🚀 Projetos
 
-- **Controle de candidaturas**: app em JavaScript para organizar vagas de estágio (empresa, status, link).
+- **Controle de Candidaturas**: app em JavaScript para organizar vagas de estágio, com busca, filtros e alerta de vagas sem resposta. [Acessar](https://marlon-santos-dev.github.io/controle-candidaturas/) · [Ver código](https://github.com/Marlon-Santos-Dev/controle-candidaturas)
 
 ### 📫 Contato
 
